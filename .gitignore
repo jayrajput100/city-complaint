@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+vendor/
+node_modules/
+uploads/
+storage/logs/
+*.log
+*.sql
+*.pem
+*.key
+credentials*.json
+.DS_Store
+.idea/
+.vscode/

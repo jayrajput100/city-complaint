@@ -1,0 +1,21 @@
+{
+  "name": "phenx/php-svg-lib",
+  "type": "library",
+  "description": "A library to read, parse and export to PDF SVG files.",
+  "homepage": "https://github.com/PhenX/php-svg-lib",
+  "license": "LGPL-3.0",
+  "authors": [
+    {
+      "name": "Fabien Ménager",
+      "email": "user@example.com"
+    }
+  ],
+  "autoload": {
+    "psr-0": {
+      "Svg\\": "src/"
+    }
+  },
+  "require": {
+    "sabberworm/php-css-parser": "6.0.*"
+  }
+}
