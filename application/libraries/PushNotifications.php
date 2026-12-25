@@ -6,7 +6,7 @@ class PushNotifications
     // (Android)API access key from Google API's Console.
     private static $API_ACCESS_KEY = GOOGLE_PUSH_API_ACCESS_KEY;
     // (iOS) Private key's passphrase.
-    private static $passphrase = 'joashp';
+    private static $passphrase = 'REDACTED';
     // (Windows Phone 8) The name of our push channel.
     private static $channelName = "joashp";
 

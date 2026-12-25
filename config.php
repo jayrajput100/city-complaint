@@ -19,13 +19,13 @@ if (!in_array($_SERVER['REMOTE_ADDR'], $white_list)) {
     $PROTOCOL = 'http://';
     $IS_LIVE = true;
     $DB_USER = 'root';
-    $DB_PASSWORD = '[REDACTED]';
+    $DB_PASSWORD = 'REDACTED';
 } else {
     // LOCALHOST
     $PROTOCOL = 'http://';
     $IS_LIVE = false;
     $DB_USER = 'root';
-    $DB_PASSWORD = '[REDACTED]';
+    $DB_PASSWORD = 'REDACTED';
 }
 
 define("IS_LIVE", $IS_LIVE);
@@ -42,7 +42,7 @@ define('ASSETS_PATH', $ASSETS_PATH);
 
 // Site Description
 define('SITE_TITLE', 'City Complaint');
-define('ENCRYPTION_KEY', '$city_complaint$');
+define('ENCRYPTION_KEY', 'REDACTED');
 
 // Emails
 define('DEV_EMAIL_ID', 'user@example.com');
